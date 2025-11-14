@@ -1,0 +1,63 @@
+# French language file for GamblingMachine
+language:
+  name: "Français"
+  changed: "Langue changée en Français"
+  list: "Langues disponibles :"
+  current: "Langue actuelle : {language}"
+  usage: "Utilisation : /slotlang <langue>"
+
+general:
+  no_permission: "Vous n'avez pas la permission d'utiliser cette commande !"
+  player_only: "Seuls les joueurs peuvent utiliser cette commande !"
+  unknown_command: "Sous-commande inconnue : {command}"
+  invalid_bet: "Montant de mise invalide ! Veuillez entrer un nombre valide."
+  not_enough_money: "Vous n'avez pas assez d'argent ! Vous avez besoin de ${amount}"
+
+slots:
+  bet_too_low: "La mise minimale est de ${amount}"
+  bet_too_high: "La mise maximale est de ${amount}"
+  starting: "Démarrage de la machine à sous avec une mise de ${amount} !"
+  win_title: "GAGNÉ !"
+  win_message: "Vous avez gagné {amount} pièces !"
+  win_symbol: "Symbole : {symbol}"
+  lose_title: "RÉESSAYEZ"
+  lose_message: "Meilleure chance la prochaine fois ! (-{amount})"
+  
+admin:
+  config_reloaded: "Configuration rechargée avec succès !"
+  stats_title: "=== Statistiques de la Machine à Sous ==="
+  betting_limits: "Limites de Mise :"
+  minimum_bet: "Mise Minimale : {amount} pièces"
+  maximum_bet: "Mise Maximale : {amount} pièces"
+  multipliers: "Multiplicateurs :"
+  probabilities: "Probabilités :"
+  sound_settings: "Réglages Sonores :"
+  
+slotblock:
+  help_title: "=== Commandes du Bloc de Machine à Sous ==="
+  register_usage: "Utilisation : /slotblock register <montantMise>"
+  block_registered: "Bloc enregistré avec succès avec un montant de mise de ${amount}"
+  block_already_registered: "Ce bloc est déjà enregistré !"
+  block_unregistered: "Bloc désenregistré avec succès !"
+  block_not_registered: "Ce bloc n'est pas enregistré !"
+  looking_at_block: "Vous devez regarder un bloc !"
+  buttons_only: "Vous ne pouvez enregistrer que des boutons ou des leviers !"
+  block_info_title: "=== Informations du Bloc ==="
+  block_location: "Emplacement : X:{x} Y:{y} Z:{z}"
+  block_world: "Monde : {world}"
+  block_bet_amount: "Montant de Mise : ${amount}"
+
+symbols:
+  diamond: "Diamant"
+  gold: "Or"
+  emerald: "Émeraude"
+  iron: "Fer"
+  copper: "Cuivre"
+  coal: "Charbon"
+  redstone: "Redstone"
+
+help:
+  slot_rewards: "< Récompenses de la Machine à Sous >"
+  match_symbols: "Faites correspondre 3 symboles pour gagner !"
+  usage: "Utilisation : /slots <montant>"
+  bet_range: "Plage de Mise : ${min} à ${max}"

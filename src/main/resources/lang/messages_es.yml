@@ -1,0 +1,63 @@
+# Spanish language file for GamblingMachine
+language:
+  name: "Español"
+  changed: "Idioma cambiado a Español"
+  list: "Idiomas disponibles:"
+  current: "Idioma actual: {language}"
+  usage: "Uso: /slotlang <idioma>"
+
+general:
+  no_permission: "¡No tienes permiso para usar este comando!"
+  player_only: "¡Solo los jugadores pueden usar este comando!"
+  unknown_command: "Subcomando desconocido: {command}"
+  invalid_bet: "¡Cantidad de apuesta inválida! Por favor ingresa un número válido."
+  not_enough_money: "¡No tienes suficiente dinero! Necesitas ${amount}"
+
+slots:
+  bet_too_low: "La apuesta mínima es ${amount}"
+  bet_too_high: "La apuesta máxima es ${amount}"
+  starting: "¡Iniciando máquina tragamonedas con apuesta de ${amount}!"
+  win_title: "¡GANASTE!"
+  win_message: "¡Has ganado {amount} monedas!"
+  win_symbol: "Símbolo: {symbol}"
+  lose_title: "INTÉNTALO DE NUEVO"
+  lose_message: "¡Mejor suerte la próxima vez! (-{amount})"
+  
+admin:
+  config_reloaded: "¡Configuración recargada exitosamente!"
+  stats_title: "=== Estadísticas de la Máquina Tragamonedas ==="
+  betting_limits: "Límites de Apuesta:"
+  minimum_bet: "Apuesta Mínima: {amount} monedas"
+  maximum_bet: "Apuesta Máxima: {amount} monedas"
+  multipliers: "Multiplicadores:"
+  probabilities: "Probabilidades:"
+  sound_settings: "Configuración de Sonido:"
+  
+slotblock:
+  help_title: "=== Comandos de Bloques de Máquina de Apuestas ==="
+  register_usage: "Uso: /slotblock register <cantidadApuesta>"
+  block_registered: "Bloque registrado exitosamente con cantidad de apuesta de ${amount}"
+  block_already_registered: "¡Este bloque ya está registrado!"
+  block_unregistered: "¡Bloque dado de baja exitosamente!"
+  block_not_registered: "¡Este bloque no está registrado!"
+  looking_at_block: "¡Debes estar mirando a un bloque!"
+  buttons_only: "¡Solo puedes registrar botones o palancas!"
+  block_info_title: "=== Información del Bloque ==="
+  block_location: "Ubicación: X:{x} Y:{y} Z:{z}"
+  block_world: "Mundo: {world}"
+  block_bet_amount: "Cantidad de Apuesta: ${amount}"
+
+symbols:
+  diamond: "Diamante"
+  gold: "Oro"
+  emerald: "Esmeralda"
+  iron: "Hierro"
+  copper: "Cobre"
+  coal: "Carbón"
+  redstone: "Redstone"
+
+help:
+  slot_rewards: "< Premios de la Tragamonedas >"
+  match_symbols: "¡Haz coincidir 3 símbolos para ganar!"
+  usage: "Uso: /slots <cantidad>"
+  bet_range: "Rango de Apuesta: ${min} a ${max}"

@@ -1,0 +1,39 @@
+# Betting Limits
+minimum-bet: 100
+maximum-bet: 10000
+
+# Multipliers for each symbol
+multipliers:
+  diamond: 100.0
+  gold: 50.0
+  emerald: 25.0
+  iron: 10.0
+  copper: 5.0
+  coal: 3.0
+  redstone: 2.0
+
+# Probability weights (out of 100)
+weights:
+  diamond: 1.0
+  gold: 3.0
+  emerald: 5.0
+  iron: 10.0
+  copper: 15.0
+  coal: 30.0
+  redstone: 36.0
+
+# Plugin Settings
+settings:
+  default-language: "en"  # Default language code
+
+# Visual Settings
+messages:
+  prefix: "§6§l[Slots]"
+  win: "§a§lCongratulations! You won §6{amount} coins§a!"
+  lose: "§c§lBetter luck next time! Lost §7{amount} coins"
+
+# Sound Settings
+sounds:
+  enabled: true
+  volume: 1.0
+  spin-pitch-increment: 0.05

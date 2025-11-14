@@ -1,0 +1,63 @@
+# Indonesian language file for GamblingMachine
+language:
+  name: "Bahasa Indonesia"
+  changed: "Bahasa diubah ke Bahasa Indonesia"
+  list: "Bahasa yang tersedia:"
+  current: "Bahasa saat ini: {language}"
+  usage: "Penggunaan: /slotlang <bahasa>"
+
+general:
+  no_permission: "Anda tidak memiliki izin untuk menggunakan perintah ini!"
+  player_only: "Hanya pemain yang dapat menggunakan perintah ini!"
+  unknown_command: "Subperintah tidak dikenal: {command}"
+  invalid_bet: "Jumlah taruhan tidak valid! Silakan masukkan angka yang valid."
+  not_enough_money: "Uang Anda tidak cukup! Anda membutuhkan ${amount}"
+
+slots:
+  bet_too_low: "Taruhan minimum adalah ${amount}"
+  bet_too_high: "Taruhan maksimum adalah ${amount}"
+  starting: "Memulai mesin slot dengan taruhan ${amount}!"
+  win_title: "MENANG!"
+  win_message: "Anda memenangkan {amount} koin!"
+  win_symbol: "Simbol: {symbol}"
+  lose_title: "COBA LAGI"
+  lose_message: "Semoga beruntung lain kali! (-{amount})"
+  
+admin:
+  config_reloaded: "Konfigurasi berhasil dimuat ulang!"
+  stats_title: "=== Statistik Mesin Slot ==="
+  betting_limits: "Batas Taruhan:"
+  minimum_bet: "Taruhan Minimum: {amount} koin"
+  maximum_bet: "Taruhan Maksimum: {amount} koin"
+  multipliers: "Pengganda:"
+  probabilities: "Probabilitas:"
+  sound_settings: "Pengaturan Suara:"
+  
+slotblock:
+  help_title: "=== Perintah Blok Mesin Judi ==="
+  register_usage: "Penggunaan: /slotblock register <jumlahTaruhan>"
+  block_registered: "Blok berhasil didaftarkan dengan jumlah taruhan ${amount}"
+  block_already_registered: "Blok ini sudah terdaftar!"
+  block_unregistered: "Blok berhasil dihapus pendaftarannya!"
+  block_not_registered: "Blok ini tidak terdaftar!"
+  looking_at_block: "Anda harus melihat ke arah blok!"
+  buttons_only: "Anda hanya dapat mendaftarkan tombol atau tuas!"
+  block_info_title: "=== Info Blok ==="
+  block_location: "Lokasi: X:{x} Y:{y} Z:{z}"
+  block_world: "Dunia: {world}"
+  block_bet_amount: "Jumlah Taruhan: ${amount}"
+
+symbols:
+  diamond: "Berlian"
+  gold: "Emas"
+  emerald: "Zamrud"
+  iron: "Besi"
+  copper: "Tembaga"
+  coal: "Batu Bara"
+  redstone: "Redstone"
+
+help:
+  slot_rewards: "< Hadiah Slot >"
+  match_symbols: "Cocokkan 3 simbol untuk menang!"
+  usage: "Penggunaan: /slots <jumlah>"
+  bet_range: "Rentang Taruhan: ${min} hingga ${max}"

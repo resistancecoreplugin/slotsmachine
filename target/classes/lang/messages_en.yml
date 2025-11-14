@@ -1,0 +1,63 @@
+# English language file for GamblingMachine
+language:
+  name: "English"
+  changed: "Language changed to English"
+  list: "Available languages:"
+  current: "Current language: {language}"
+  usage: "Usage: /slotlang <language>"
+
+general:
+  no_permission: "You don't have permission to use this command!"
+  player_only: "Only players can use this command!"
+  unknown_command: "Unknown subcommand: {command}"
+  invalid_bet: "Invalid bet amount! Please enter a valid number."
+  not_enough_money: "You don't have enough money! You need ${amount}"
+
+slots:
+  bet_too_low: "Minimum bet is ${amount}"
+  bet_too_high: "Maximum bet is ${amount}"
+  starting: "Starting slot machine with bet of ${amount}!"
+  win_title: "WIN!"
+  win_message: "You won {amount} coins!"
+  win_symbol: "Symbol: {symbol}"
+  lose_title: "TRY AGAIN"
+  lose_message: "Better luck next time! (-{amount})"
+  
+admin:
+  config_reloaded: "Configuration reloaded successfully!"
+  stats_title: "=== Slot Machine Stats ==="
+  betting_limits: "Betting Limits:"
+  minimum_bet: "Minimum Bet: {amount} coins"
+  maximum_bet: "Maximum Bet: {amount} coins"
+  multipliers: "Multipliers:"
+  probabilities: "Probabilities:"
+  sound_settings: "Sound Settings:"
+  
+slotblock:
+  help_title: "=== Gambling Machine Block Commands ==="
+  register_usage: "Usage: /slotblock register <betAmount>"
+  block_registered: "Block registered successfully with bet amount of ${amount}"
+  block_already_registered: "This block is already registered!"
+  block_unregistered: "Block unregistered successfully!"
+  block_not_registered: "This block is not registered!"
+  looking_at_block: "You must be looking at a block!"
+  buttons_only: "You can only register buttons or levers!"
+  block_info_title: "=== Block Info ==="
+  block_location: "Location: X:{x} Y:{y} Z:{z}"
+  block_world: "World: {world}"
+  block_bet_amount: "Bet Amount: ${amount}"
+
+symbols:
+  diamond: "Diamond"
+  gold: "Gold"
+  emerald: "Emerald"
+  iron: "Iron"
+  copper: "Copper"
+  coal: "Coal"
+  redstone: "Redstone"
+
+help:
+  slot_rewards: "< Slot Rewards >"
+  match_symbols: "Match 3 symbols to win!"
+  usage: "Usage: /slots <amount>"
+  bet_range: "Bet Range: ${min} to ${max}"

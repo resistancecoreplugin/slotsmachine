@@ -1,0 +1,63 @@
+# Chinese language file for GamblingMachine
+language:
+  name: "中文"
+  changed: "语言已更改为中文"
+  list: "可用语言："
+  current: "当前语言：{language}"
+  usage: "用法：/slotlang <语言>"
+
+general:
+  no_permission: "您没有使用此命令的权限！"
+  player_only: "只有玩家可以使用此命令！"
+  unknown_command: "未知的子命令：{command}"
+  invalid_bet: "无效的投注金额！请输入有效的数字。"
+  not_enough_money: "您的钱不够！您需要${amount}"
+
+slots:
+  bet_too_low: "最低投注为${amount}"
+  bet_too_high: "最高投注为${amount}"
+  starting: "正在启动投注额为${amount}的老虎机！"
+  win_title: "赢了！"
+  win_message: "您赢了{amount}个硬币！"
+  win_symbol: "符号：{symbol}"
+  lose_title: "再试一次"
+  lose_message: "祝下次好运！(-{amount})"
+  
+admin:
+  config_reloaded: "配置已成功重新加载！"
+  stats_title: "=== 老虎机统计 ==="
+  betting_limits: "投注限额："
+  minimum_bet: "最低投注：{amount}硬币"
+  maximum_bet: "最高投注：{amount}硬币"
+  multipliers: "倍数："
+  probabilities: "概率："
+  sound_settings: "声音设置："
+  
+slotblock:
+  help_title: "=== 赌博机块命令 ==="
+  register_usage: "用法：/slotblock register <投注金额>"
+  block_registered: "已成功注册投注金额为${amount}的方块"
+  block_already_registered: "此方块已经注册！"
+  block_unregistered: "方块已成功注销！"
+  block_not_registered: "此方块未注册！"
+  looking_at_block: "您必须看着一个方块！"
+  buttons_only: "您只能注册按钮或拉杆！"
+  block_info_title: "=== 方块信息 ==="
+  block_location: "位置：X:{x} Y:{y} Z:{z}"
+  block_world: "世界：{world}"
+  block_bet_amount: "投注金额：${amount}"
+
+symbols:
+  diamond: "钻石"
+  gold: "金"
+  emerald: "绿宝石"
+  iron: "铁"
+  copper: "铜"
+  coal: "煤"
+  redstone: "红石"
+
+help:
+  slot_rewards: "< 老虎机奖励 >"
+  match_symbols: "匹配3个符号即可获胜！"
+  usage: "用法：/slots <金额>"
+  bet_range: "投注范围：${min}至${max}"

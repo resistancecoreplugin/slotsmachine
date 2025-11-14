@@ -1,0 +1,63 @@
+# Japanese language file for GamblingMachine
+language:
+  name: "日本語"
+  changed: "言語が日本語に変更されました"
+  list: "利用可能な言語："
+  current: "現在の言語：{language}"
+  usage: "使用法：/slotlang <言語>"
+
+general:
+  no_permission: "このコマンドを使用する権限がありません！"
+  player_only: "プレイヤーのみがこのコマンドを使用できます！"
+  unknown_command: "不明なサブコマンド：{command}"
+  invalid_bet: "無効な賭け金額です！有効な数値を入力してください。"
+  not_enough_money: "お金が足りません！${amount}必要です"
+
+slots:
+  bet_too_low: "最低賭け金は${amount}です"
+  bet_too_high: "最高賭け金は${amount}です"
+  starting: "${amount}の賭け金でスロットマシンを開始します！"
+  win_title: "勝利！"
+  win_message: "{amount}コインを獲得しました！"
+  win_symbol: "シンボル：{symbol}"
+  lose_title: "もう一度"
+  lose_message: "次回の幸運を祈ります！(-{amount})"
+  
+admin:
+  config_reloaded: "設定が正常に再読み込みされました！"
+  stats_title: "=== スロットマシン統計 ==="
+  betting_limits: "賭け金制限："
+  minimum_bet: "最低賭け金：{amount}コイン"
+  maximum_bet: "最高賭け金：{amount}コイン"
+  multipliers: "倍率："
+  probabilities: "確率："
+  sound_settings: "サウンド設定："
+  
+slotblock:
+  help_title: "=== ギャンブルマシンブロックコマンド ==="
+  register_usage: "使用法：/slotblock register <賭け金額>"
+  block_registered: "ブロックが${amount}の賭け金で正常に登録されました"
+  block_already_registered: "このブロックは既に登録されています！"
+  block_unregistered: "ブロックの登録が正常に解除されました！"
+  block_not_registered: "このブロックは登録されていません！"
+  looking_at_block: "ブロックを見ている必要があります！"
+  buttons_only: "ボタンまたはレバーのみを登録できます！"
+  block_info_title: "=== ブロック情報 ==="
+  block_location: "位置：X:{x} Y:{y} Z:{z}"
+  block_world: "ワールド：{world}"
+  block_bet_amount: "賭け金額：${amount}"
+
+symbols:
+  diamond: "ダイヤモンド"
+  gold: "金"
+  emerald: "エメラルド"
+  iron: "鉄"
+  copper: "銅"
+  coal: "石炭"
+  redstone: "レッドストーン"
+
+help:
+  slot_rewards: "< スロット報酬 >"
+  match_symbols: "3つのシンボルを一致させて勝利しよう！"
+  usage: "使用法：/slots <金額>"
+  bet_range: "賭け金範囲：${min}〜${max}"

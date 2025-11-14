@@ -1,0 +1,63 @@
+# Russian language file for GamblingMachine
+language:
+  name: "Русский"
+  changed: "Язык изменен на Русский"
+  list: "Доступные языки:"
+  current: "Текущий язык: {language}"
+  usage: "Использование: /slotlang <язык>"
+
+general:
+  no_permission: "У вас нет разрешения использовать эту команду!"
+  player_only: "Только игроки могут использовать эту команду!"
+  unknown_command: "Неизвестная подкоманда: {command}"
+  invalid_bet: "Неверная сумма ставки! Пожалуйста, введите допустимое число."
+  not_enough_money: "У вас недостаточно денег! Вам нужно ${amount}"
+
+slots:
+  bet_too_low: "Минимальная ставка составляет ${amount}"
+  bet_too_high: "Максимальная ставка составляет ${amount}"
+  starting: "Запуск игрового автомата со ставкой ${amount}!"
+  win_title: "ВЫИГРЫШ!"
+  win_message: "Вы выиграли {amount} монет!"
+  win_symbol: "Символ: {symbol}"
+  lose_title: "ПОПРОБУЙТЕ СНОВА"
+  lose_message: "Удачи в следующий раз! (-{amount})"
+  
+admin:
+  config_reloaded: "Конфигурация успешно перезагружена!"
+  stats_title: "=== Статистика Игрового Автомата ==="
+  betting_limits: "Ограничения Ставок:"
+  minimum_bet: "Минимальная Ставка: {amount} монет"
+  maximum_bet: "Максимальная Ставка: {amount} монет"
+  multipliers: "Множители:"
+  probabilities: "Вероятности:"
+  sound_settings: "Настройки Звука:"
+  
+slotblock:
+  help_title: "=== Команды Блока Игрового Автомата ==="
+  register_usage: "Использование: /slotblock register <суммаСтавки>"
+  block_registered: "Блок успешно зарегистрирован с суммой ставки ${amount}"
+  block_already_registered: "Этот блок уже зарегистрирован!"
+  block_unregistered: "Блок успешно отменен!"
+  block_not_registered: "Этот блок не зарегистрирован!"
+  looking_at_block: "Вы должны смотреть на блок!"
+  buttons_only: "Вы можете регистрировать только кнопки или рычаги!"
+  block_info_title: "=== Информация о Блоке ==="
+  block_location: "Местоположение: X:{x} Y:{y} Z:{z}"
+  block_world: "Мир: {world}"
+  block_bet_amount: "Сумма Ставки: ${amount}"
+
+symbols:
+  diamond: "Алмаз"
+  gold: "Золото"
+  emerald: "Изумруд"
+  iron: "Железо"
+  copper: "Медь"
+  coal: "Уголь"
+  redstone: "Редстоун"
+
+help:
+  slot_rewards: "< Награды Игрового Автомата >"
+  match_symbols: "Совместите 3 символа, чтобы выиграть!"
+  usage: "Использование: /slots <сумма>"
+  bet_range: "Диапазон Ставок: от ${min} до ${max}"

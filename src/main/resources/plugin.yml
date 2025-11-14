@@ -1,0 +1,35 @@
+name: GamblingMachine
+version: '1.3'
+main: com.resistancecore.gamblingmachine.GamblingMachinePlugin
+api-version: '1.21'
+depend: [Vault]
+commands:
+  slots:
+    description: Open the slot machine
+    usage: /slots <bet> or /slots <player> <bet> for console/command blocks
+    permission: gamblingmachine.use
+  slotadmin:
+    description: Admin commands for slot machine
+    usage: /slotadmin <reload|stats>
+    permission: gamblingmachine.admin
+  slotblock:
+    description: Register or unregister interactive blocks
+    usage: /slotblock <register|unregister|info>
+    permission: gamblingmachine.admin
+  slotlang:
+    description: Change the language for messages
+    usage: /slotlang <language>
+    permission: gamblingmachine.use
+    
+permissions:
+  gamblingmachine.use:
+    description: Allows using the slot machine
+    default: true
+  gamblingmachine.admin:
+    description: Allows managing the slot machine
+    default: op
+  gamblingmachine.*:
+    description: Gives access to all gambling machine commands
+    children:
+      gamblingmachine.use: true
+      gamblingmachine.admin: true

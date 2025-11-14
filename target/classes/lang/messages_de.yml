@@ -1,0 +1,63 @@
+# German language file for GamblingMachine
+language:
+  name: "Deutsch"
+  changed: "Sprache zu Deutsch geändert"
+  list: "Verfügbare Sprachen:"
+  current: "Aktuelle Sprache: {language}"
+  usage: "Verwendung: /slotlang <sprache>"
+
+general:
+  no_permission: "Du hast keine Berechtigung, diesen Befehl zu verwenden!"
+  player_only: "Nur Spieler können diesen Befehl verwenden!"
+  unknown_command: "Unbekannter Unterbefehl: {command}"
+  invalid_bet: "Ungültiger Wetteinsatz! Bitte gib eine gültige Zahl ein."
+  not_enough_money: "Du hast nicht genug Geld! Du brauchst ${amount}"
+
+slots:
+  bet_too_low: "Der Mindesteinsatz beträgt ${amount}"
+  bet_too_high: "Der Höchsteinsatz beträgt ${amount}"
+  starting: "Starte Spielautomat mit Einsatz von ${amount}!"
+  win_title: "GEWONNEN!"
+  win_message: "Du hast {amount} Münzen gewonnen!"
+  win_symbol: "Symbol: {symbol}"
+  lose_title: "VERSUCH ES NOCHMAL"
+  lose_message: "Mehr Glück beim nächsten Mal! (-{amount})"
+  
+admin:
+  config_reloaded: "Konfiguration erfolgreich neu geladen!"
+  stats_title: "=== Spielautomat Statistiken ==="
+  betting_limits: "Wetteinsätze:"
+  minimum_bet: "Mindesteinsatz: {amount} Münzen"
+  maximum_bet: "Höchsteinsatz: {amount} Münzen"
+  multipliers: "Multiplikatoren:"
+  probabilities: "Wahrscheinlichkeiten:"
+  sound_settings: "Toneinstellungen:"
+  
+slotblock:
+  help_title: "=== Glücksspielautomat Block-Befehle ==="
+  register_usage: "Verwendung: /slotblock register <Einsatzbetrag>"
+  block_registered: "Block erfolgreich registriert mit Einsatz von ${amount}"
+  block_already_registered: "Dieser Block ist bereits registriert!"
+  block_unregistered: "Block erfolgreich abgemeldet!"
+  block_not_registered: "Dieser Block ist nicht registriert!"
+  looking_at_block: "Du musst auf einen Block schauen!"
+  buttons_only: "Du kannst nur Knöpfe oder Hebel registrieren!"
+  block_info_title: "=== Block Info ==="
+  block_location: "Position: X:{x} Y:{y} Z:{z}"
+  block_world: "Welt: {world}"
+  block_bet_amount: "Einsatzbetrag: ${amount}"
+
+symbols:
+  diamond: "Diamant"
+  gold: "Gold"
+  emerald: "Smaragd"
+  iron: "Eisen"
+  copper: "Kupfer"
+  coal: "Kohle"
+  redstone: "Redstone"
+
+help:
+  slot_rewards: "< Spielautomat Gewinne >"
+  match_symbols: "Finde 3 gleiche Symbole, um zu gewinnen!"
+  usage: "Verwendung: /slots <betrag>"
+  bet_range: "Einsatzbereich: ${min} bis ${max}"

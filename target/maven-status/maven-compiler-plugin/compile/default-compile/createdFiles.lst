@@ -1,0 +1,13 @@
+com\example\gamblingmachine\InteractiveBlockManager$InteractiveBlock.class
+com\example\gamblingmachine\SlotMachineCommand.class
+com\example\gamblingmachine\LanguageManager.class
+com\example\gamblingmachine\SlotLangCommand.class
+com\example\gamblingmachine\SlotBlockCommand.class
+com\example\gamblingmachine\SlotMachine$1.class
+com\example\gamblingmachine\SlotMachineListener.class
+com\example\gamblingmachine\SlotMachine$2.class
+com\example\gamblingmachine\GamblingMachinePlugin.class
+com\example\gamblingmachine\InteractiveBlockManager.class
+com\example\gamblingmachine\InteractiveBlockListener.class
+com\example\gamblingmachine\SlotMachine.class
+com\example\gamblingmachine\SlotAdminCommand.class
